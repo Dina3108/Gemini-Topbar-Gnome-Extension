@@ -1,0 +1,13 @@
+{
+  "uuid": "gemini-topbar@dinakar3108",
+  "name": "Gemini Top Bar",
+  "description": "Chat with Google Gemini from the GNOME top bar and display the latest response directly in the top header bar. Compatible with Ubuntu 22.04 (GNOME 42).",
+  "shell-version": [
+    "42",
+    "43",
+    "44"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.gemini-topbar",
+  "version": 1
+}
+

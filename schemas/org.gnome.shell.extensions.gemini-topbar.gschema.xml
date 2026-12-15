@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.gemini-topbar" path="/org/gnome/shell/extensions/gemini-topbar/">
+    <key name="api-key" type="s">
+      <default>""</default>
+      <summary>Gemini API Key</summary>
+      <description>Your Google Gemini API key used to authenticate requests.</description>
+    </key>
+    <key name="model" type="s">
+      <default>"gemini-3.5-flash-lite"</default>
+      <summary>Model</summary>
+      <description>Gemini model to use (e.g., gemini-3.5-flash-lite, gemini-3.8-flash).</description>
+    </key>
+    <key name="system-prompt" type="s">
+      <default>"You are a concise assistant. Keep answers brief, accurate, and easy to read."</default>
+      <summary>System Prompt</summary>
+      <description>System instruction sent at the beginning of each conversation.</description>
+    </key>
+    <key name="max-panel-chars" type="i">
+      <default>45</default>
+      <range min="12" max="150"/>
+      <summary>Max Top Bar Characters</summary>
+      <description>Maximum number of characters of the latest response displayed directly on the top header bar.</description>
+    </key>
+    <key name="panel-position" type="s">
+      <default>"right"</default>
+      <summary>Panel Position</summary>
+      <description>Where to place the indicator in the top bar: left, center, or right.</description>
+    </key>
+    <key name="temperature" type="d">
+      <default>0.7</default>
+      <range min="0.0" max="2.0"/>
+      <summary>Temperature</summary>
+      <description>Sampling temperature between 0.0 and 2.0.</description>
+    </key>
+    <key name="max-history" type="i">
+      <default>10</default>
+      <range min="2" max="40"/>
+      <summary>Max History Messages</summary>
+      <description>Maximum number of recent user/assistant messages kept in context.</description>
+    </key>
+    <key name="theme" type="s">
+      <default>"auto"</default>
+      <summary>UI Theme</summary>
+      <description>Popup theme mode: auto (follow system), dark, or light.</description>
+    </key>
+    <key name="web-search" type="b">
+      <default>true</default>
+      <summary>Real-Time Web Search</summary>
+      <description>Enable Google Search grounding in Gemini API requests for live internet data.</description>
+    </key>
+    <key name="webhook-url" type="s">
+      <default>""</default>
+      <summary>Webhook URL</summary>
+      <description>Optional HTTP POST webhook URL notified with each prompt and response.</description>
+    </key>
+  </schema>
+</schemalist>
+
