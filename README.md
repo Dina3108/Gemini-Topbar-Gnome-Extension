@@ -6,7 +6,7 @@ A fast, lightweight GNOME Shell extension for **Ubuntu 22.04 (GNOME 42)** that l
 
 | Dark Mode (Top Bar Popup) | Light Mode (Popup Chat) |
 | :---: | :---: |
-| ![Gemini Topbar Dark Mode](assets/dark-mode-v2.jpg) | ![Gemini Topbar Light Mode](assets/light-mode-v2.jpg) |
+| ![Gemini Topbar Dark Mode](assets/dark-mode-v3.jpg) | ![Gemini Topbar Light Mode](assets/light-mode-v3.jpg) |
 
 ## Features
 - **Top Header Bar Response**: Displays the latest Gemini reply directly in the GNOME top panel (with configurable max character length and live `Thinking... Xs` timer).
