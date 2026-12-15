@@ -1,23 +1,31 @@
-# Gemini Top Bar (GNOME 42 / Ubuntu 22.04)
+# Gemini Topbar GNOME Extension
 
-A lightweight GNOME Shell extension for Ubuntu 22.04 (GNOME 42) that lets you chat with Google Gemini from your top bar and displays the latest response directly in the top header bar.
+A fast, lightweight GNOME Shell extension for **Ubuntu 22.04 (GNOME 42)** that lets you chat with Google Gemini directly from your top header bar, stream responses in real time, and display the latest answer right in the panel.
+
+## Screenshots
+
+| Dark Mode (Top Bar Popup) | Light Mode (Popup Chat) |
+| :---: | :---: |
+| ![Gemini Topbar Dark Mode](assets/dark-mode.jpg) | ![Gemini Topbar Light Mode](assets/light-mode.jpg) |
 
 ## Features
-- **Top Header Bar Response**: Shows the latest Gemini reply directly in the top panel (configurable max character length).
-- **Quick Popup Chat**: Click the top bar widget to open a chat popup with conversation history, prompt input (`Enter` to send), `Copy`, `Clear`, and `Settings`.
-- **Configurable**: Set your Gemini API key, model (`gemini-2.5-flash`, `gemini-2.5-pro`, etc.), system prompt, temperature, history limit, and top bar position (`left`, `center`, `right`).
+- **Top Header Bar Response**: Displays the latest Gemini reply directly in the GNOME top panel (with configurable max character length and live `Thinking... Xs` timer).
+- **Real-Time Streaming**: Streams responses word-by-word via Gemini SSE (`streamGenerateContent`), with elapsed response time (`e.g. 2.8s`) and a `Copy` button on every response.
+- **Real-Time Web Search & Webhooks**: Built-in `Web: On/Off` toggle using Google Search grounding (with automatic live web fallback) plus optional webhook notifications.
+- **Dark & Light Mode**: Automatically follows your Ubuntu system theme or switches manually (`Auto` / `Dark` / `Light`) using the `Saira` font family.
+- **Prompt History**: Press `↑` / `↓` in the input box to recall previous prompts.
+- **Wayland Hot Reload**: Includes `reload.sh` (`core.js` dynamic loader) so UI, CSS, and code updates reload in 0.5s without logging out.
 
 ## Installation
 
 ```bash
-cd gemini-topbar@dinakar3108
-chmod +x install.sh
+git clone https://github.com/Dina3108/Gemini-Topbar-Gnome-Extension.git
+cd Gemini-Topbar-Gnome-Extension
+chmod +x install.sh reload.sh
 ./install.sh
 ```
 
-Then restart GNOME Shell:
-- **X11**: Press `Alt + F2`, type `r`, and press `Enter`.
-- **Wayland**: Log out and log back in.
+Then restart GNOME Shell once (`Alt+F2` → `r` → `Enter` on X11, or log out and back in on Wayland).
 
 ## Configure Your Gemini API Key
 
@@ -25,5 +33,10 @@ Then restart GNOME Shell:
 gnome-extensions prefs gemini-topbar@dinakar3108
 ```
 
-Or click the **Gemini** widget in the top bar and click **Settings**.
+Or click **Gemini** in the top bar → **Settings**.
 
+## Reload Changes (Without Logging Out on Wayland)
+
+```bash
+./reload.sh
+```
