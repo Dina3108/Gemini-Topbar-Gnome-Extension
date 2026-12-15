@@ -1,6 +1,6 @@
 # Gemini Topbar GNOME Extension
 
-A fast, lightweight GNOME Shell extension for **Ubuntu 22.04 (GNOME 42)** that lets you chat with Google Gemini directly from your top header bar, stream responses in real time, and display the latest answer right in the panel.
+A fast, lightweight GNOME Shell extension for **Ubuntu 22.04 – 26.04+ (GNOME 42 – 49)** that lets you chat with Google Gemini directly from your top header bar, stream responses in real time, and display the latest answer right in the panel.
 
 ## Screenshots
 
